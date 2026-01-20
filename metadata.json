@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of Copy of 闲妖集 - 高级图像工作室",
+  "description": "集成了背景移除、图像增强和专业分镜生成功能的 AI 驱动图像处理平台。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "闲妖集",
+  "short_name": "闲妖集",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#8A2BE2",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/10531/10531607.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
